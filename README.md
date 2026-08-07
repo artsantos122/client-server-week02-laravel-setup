@@ -9,12 +9,12 @@ Client-Server Technologies are the foundation of modern web systems — where th
 The purpose of this project is to set up a complete and professional development environment, verify all required tools, create a basic Laravel application, and document the entire process properly using version control.
 
 Objectives
-✅ Install and configure all required development tools correctly
-✅ Verify the versions of PHP, Composer, Laravel, Git, MySQL, and VS Code
-✅ Create and run a new Laravel project successfully
-✅ Customize the default homepage with personal information
-✅ Organize files, screenshots, and documentation properly
-✅ Use Git and GitHub for version control and project submission
+Install and configure all required development tools correctly
+Verify the versions of PHP, Composer, Laravel, Git, MySQL, and VS Code
+Create and run a new Laravel project successfully
+Customize the default homepage with personal information
+Organize files, screenshots, and documentation properly
+Use Git and GitHub for version control and project submission
 
 Development Environment
 | Tool / Component | Details |
