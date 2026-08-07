@@ -16,7 +16,7 @@ Development Environment
 - *PHP Version:* 8.3.9
 - *Composer Version:* 2.8.5
 - *Laravel Installer Version:* 5.31.1
-- *Git Version:* [Ilagay ang lumabas nung nag-type ka ng `git --version`]
+- *Git Version:* git version 2.51.0.windows.2
 - *MySQL Version:* 8.0.46
 - *Visual Studio Code:* Latest Stable Version
 
