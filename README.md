@@ -1,72 +1,88 @@
+Project Title
 Mini Project 01: Professional Laravel Development Environment Setup
 
 Introduction
-Laravel is a modern PHP web framework that follows the Model-View-Controller (MVC) pattern, making it easier and faster to build secure and scalable web applications. Client-Server Technologies are the foundation of web development — where the client sends requests, and the server processes and returns responses. This project aims to set up a complete local development environment for Laravel applications, following professional standards.
+Laravel is a free and open-source PHP web framework designed for building web applications following the MVC (Model-View-Controller) architectural pattern. It simplifies common tasks such as authentication, routing, sessions, and caching, making development faster and more organized.
+
+Client-Server Technologies are the foundation of modern web systems — where the client (browser/device) sends requests, and the server processes and returns responses. This setup is essential for creating scalable, secure, and efficient applications.
+
+The purpose of this project is to set up a complete and professional development environment, verify all required tools, create a basic Laravel application, and document the entire process properly using version control.
 
 Objectives
-1. Install and configure all required tools: PHP, Composer, Laravel, Git, MySQL, and Visual Studio Code.
-2. Verify that every tool is installed correctly using command-line checks.
-3. Create and run a working Laravel application locally.
-4. Customize the default homepage with student information.
-5. Use Git for version control and host the project on GitHub.
-6. Document the entire process clearly using Markdown.
+✅ Install and configure all required development tools correctly
+✅ Verify the versions of PHP, Composer, Laravel, Git, MySQL, and VS Code
+✅ Create and run a new Laravel project successfully
+✅ Customize the default homepage with personal information
+✅ Organize files, screenshots, and documentation properly
+✅ Use Git and GitHub for version control and project submission
 
 Development Environment
-- *Operating System:* Windows 11
-- *PHP Version:* 8.3.9
-- *Composer Version:* 2.8.5
-- *Laravel Installer Version:* 5.31.1
-- *Git Version:* git version 2.51.0.windows.2
-- *MySQL Version:* 8.0.46
-- *Visual Studio Code:* Latest Stable Version
+| Tool / Component | Details |
+|---|---|
+| Operating System | *Windows 11* |
+| PHP Version | *8.5.9* |
+| Laravel Installer Version | *5.31.1* |
+| Composer Version | *2.10.2* |
+| Git Version | *2.51.0.windows.2* |
+| MySQL Version | *8.0.46* |
+| Visual Studio Code | *Latest Stable Version* |
 
 Installation Steps
-1. Downloaded PHP 8.x, set extension_dir, enabled required extensions (fileinfo, sqlite3, pdo_sqlite), and added PHP to System PATH.
-2. Installed Composer globally and verified the installation.
-3. Installed Laravel Installer via Composer: composer global require laravel/installer.
-4. Installed Git and configured system PATH.
-5. Installed MySQL Server 8.0 and added the bin folder to System PATH.
-6. Installed Visual Studio Code for code editing.
-7. Created Laravel project: composer create-project laravel/laravel hello-laravel.
-8. Generated application key: php artisan key:generate.
-9. Changed session driver to file in .env to avoid database errors.
-10. Ran the server: php artisan serve.
-11. Modified resources/views/welcome.blade.php to display student details.
+1. *Install PHP*: Download from windows.php.net, extract files, and add folder to System PATH. Verify using: php -v
+2. *Install Composer*: Run the installer from getcomposer.org. Verify using: composer -V
+3. *Install Laravel Installer*: Open CMD and run: composer global require laravel/installer. Verify using: laravel -V
+4. *Install Git*: Download from git-scm.com and follow setup. Verify using: git --version
+5. *Install MySQL*: Download MySQL Installer, install Server and Workbench. Verify using: mysql --version
+6. *Install VS Code*: Download from code.visualstudio.com and install recommended extensions.
+7. *Create Laravel Project*: Run: composer create-project laravel/laravel hello-laravel
+8. *Run Application*: Go to project folder → run: php artisan serve → open http://127.0.0.1:8000
+
+(All verification steps are shown in the Screenshots section below)
 
 Project Structure
-- **app/** – Contains core application logic, models, and controllers.
-- **bootstrap/** – Initializes the framework and loads configuration.
-- **config/** – All configuration files for database, app, sessions, and more.
-- **database/** – Stores database file, migrations, and seeders.
-- **public/** – The entry point of the application and public assets.
-- **resources/** – View files, CSS, and other frontend assets.
-- **routes/** – Defines all application URLs and what they do.
+- **app/** – Contains the core code of the application (Models, Controllers, Middleware)
+- **routes/** – Defines all URL paths and what code runs when a user visits a page
+- **resources/** – Holds view files, CSS, JavaScript, and images used in the frontend
+- **public/** – The entry point of the app; contains publicly accessible files like index.php
+- **config/** – All configuration settings for database, app, mail, and other services
+- **database/** – Stores database migrations, seeders, and SQLite database files
 
-Problems Encountered and Solutions
-| Problem | Solution |
-|---|---|
-| fileinfo extension not found | Removed the semicolon ; before extension=fileinfo in C:\PHP\php.ini |
-| mysql command not recognized | Added C:\Program Files\MySQL\MySQL Server 8.0\bin to System Environment Variables |
-| Missing application key | Ran php artisan key:generate |
-| SQLite driver not found | Enabled extension=sqlite3 and extension=pdo_sqlite in php.ini |
-| No such table: sessions | Changed SESSION_DRIVER=database to SESSION_DRIVER=file in .env |
+Problems Encountered
+1. *PHP and Composer not recognized in CMD* – Even after installation, commands showed “not recognized as internal command”
+2. *Default Laravel homepage not reflecting changes* – Edits made in VS Code did not appear on the browser immediately
+3. *File extension error with README* – File automatically saved as .txt instead of .md causing display issues on GitHub
+
+Solutions
+1. *Fixed PATH variable*: Added the PHP folder and Composer’s vendor/bin folder to System Environment Variables, then restarted CMD
+2. *Cleared cache and restarted server*: Ran php artisan optimize:clear and stopped/started php artisan serve again
+3. *Showed file extensions in Windows*: Enabled “File name extensions” in the View tab, then renamed the file correctly to README.md
 
 Screenshots
-All verification and output screenshots are stored inside the **screenshots/** folder:
-- php-version.png
-- composer-version.png
-- laravel-version.png
-- git-version.png
-- mysql-version.png
-- vscode.png
-- artisan-serve.png
-- hello-laravel-homepage.png
+| Description | File Name |
+|---|---|
+| PHP Version Verification | php-version.png |
+| Composer Version Verification | composer-version.png |
+| Laravel Installer Version | laravel-version.png |
+| Git Version | git-version.png |
+| MySQL Version | mysql-version.png |
+| Visual Studio Code Interface | vscode.png |
+| Laravel Server Running | artisan-serve.png |
+| Customized Laravel Homepage | hello-laravel-homepage.png |
 
 Reflection
-Setting up this Laravel development environment taught me that proper configuration is the most important part of development. I learned how to troubleshoot common issues like missing extensions, system path problems, and environment settings — skills that I will use in every project I build. I realized that Laravel simplifies many complex tasks, but understanding how each part works is still necessary. This activity showed me how client and server communicate, and how tools work together to create functional web applications. This experience gave me the confidence to handle more complex projects in the future, especially when working with databases, version control, and deployment.
+Throughout this activity, I learned that setting up a development environment requires patience and attention to detail. I realized that every tool must work together properly — if one is missing or misconfigured, the whole system will not run. I gained hands-on experience in troubleshooting common issues like path errors, file naming problems, and server configurations.
+
+The challenges I faced taught me how to search for solutions, read documentation carefully, and understand how different technologies connect with one another. I learned that Laravel follows organized structures that make it easier to build and maintain large projects compared to plain PHP coding.
+
+Laravel is very important in client-server development because it provides a solid foundation that handles security, database connections, and request handling efficiently. It bridges the gap between what the user sees and what happens behind the scenes on the server.
+
+This knowledge will help me greatly in future projects because I now understand how to prepare my workspace properly before coding. Mastering version control with Git and GitHub will also help me collaborate better with classmates and developers, track changes safely, and build professional habits that are needed in the IT industry.
 
 References
-- Laravel Documentation. (2026). Laravel - The PHP Framework For Web Artisans. https://laravel.com/docs
-- PHP Documentation. (2026). PHP: Hypertext Preprocessor. https://www.php.net/docs.php
-- Composer Documentation. (2026). Dependency Management for PHP. https://getcomposer.org/doc/
-- Git Documentation. (2026). Git - Distributed Is Everyone’s Business. https://git-scm.com/doc
+Laravel. (2024). Laravel Documentation. https://laravel.com/docs
+
+PHP Group. (2024). PHP: Hypertext Preprocessor Documentation. https://www.php.net/docs.php
+
+Composer. (2024). Composer Documentation. https://getcomposer.org/doc/
+
+Git. (2024). Git Reference Manual. https://git-scm.com/doc
